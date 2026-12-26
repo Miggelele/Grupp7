@@ -201,10 +201,20 @@ def searchEvent():
 
 
 
+""" If satsen under är för att kolla om filen körs direkt.
+    Om filen körs direkt innebär det att __name__ == "__main__" är sant.
+    Då kommer vi att hämta alla events och printa dem (såsom det är gjort nu).
+    Detta är här just nu för att vi testar med ReaderWriter så att vi inte behöver göra för många API calls.
+    
+    TLDR:
+    Basically kort och gott, det här hjälper förhindra att vi gör API-calls varje gång vi använder denna filen.
+    Tack för mig.
+    Author: Jim
+"""
+if __name__ == "__main__":
+    events = searchEvent()
 
-events = searchEvent()
+    print("Antal hämtade events:", len(events))
 
-print("Antal hämtade events:", len(events))
-
-for event in events:
-    print(event)
+    for event in events:
+        print(event)
