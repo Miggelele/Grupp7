@@ -5,7 +5,8 @@ import requests
 
 """Denna metoden tar reda på själva hållpltasens ID, den gör lite olika kollar t.ex om det användaren skriver 
 är en exakt match med vad hållplatsen faktiskt heter, sen så kollar det om det finns hållplatser som börjar på det användaren skrev.
-sen beroende på vilkete vilkor som uppfylls retuneras det ID:et"""
+sen beroende på vilkete vilkor som uppfylls retuneras det ID:et
+Author: Erik"""
 def getStopId(stopName):
     if not API_KEY:
         raise ValueError("API_KEY inte satt eller saknas")
@@ -69,7 +70,8 @@ def getStopId(stopName):
 
 
 """Metoden hämtar resan till en punkt från en annan. numF = 6 är för att resrobot tillåter bara värden mellan 1 och 6
-och det bestämmer hur många reseförslag som skickas tilbaka, jag tänker att man vill ha en hel del resor att titta på."""
+och det bestämmer hur många reseförslag som skickas tilbaka, jag tänker att man vill ha en hel del resor att titta på.
+Author: Erik"""
 def getTrips(startPoint, endPoint):
 
     if not API_KEY:

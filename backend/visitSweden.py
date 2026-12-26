@@ -10,7 +10,8 @@ import requests
     hela objektet.
 
     Om värdet istället är en referens med "@id" returneras referensen.
-    Om värdet redan är ett vanligt värde returneras det direkt //Erik"""
+    Om värdet redan är ett vanligt värde returneras det direkt 
+    Author: Erik"""
 def getValue(value):
     if isinstance(value, dict):
         return value.get("@value") or value.get("@id")
@@ -30,7 +31,8 @@ def getValue(value):
    referensens "@id".
 
    Om objektet hittas returneras det. Om referensen är ogiltig eller
-   objektet inte hittas returneras en tom dictionary //Erik"""
+   objektet inte hittas returneras en tom dictionary 
+    Author: Erik"""
 def getLinkedObject(graph, reference):
     if not isinstance(reference,dict):
         return {}
@@ -97,7 +99,8 @@ def getLinkedObject(graph, reference):
     Resultatet blir en lista med eventobjekt som backend kan skicka
     vidare till frontend. Frontend kan sedan använda koordinaterna
     för att skapa kartnålar och visa rätt eventinformation när en
-    användare klickar på en nål //Erik"""
+    användare klickar på en nål 
+    Author: Erik"""
 def searchEvent():
     url = "https://data.visitsweden.com/store/search"
 
