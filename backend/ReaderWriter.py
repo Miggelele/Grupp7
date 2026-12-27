@@ -4,8 +4,52 @@ import json
     Uhhh, här är rätt mycket att förklara egentligen, en del av det tänker jag säger sig själv.
     Men lite Pyton lärdomar (finns en TLDR om du vill skippa detta) som kan vara intressanta.
     "with" är en "context manager" vilket basically ser till att filen stängs automatiskt när vi är färdiga med den. ÄVEN om något skulle gå fel.
-    "W" Står för "write mode" vilket betyder att vi vill skriva till vår fil
+    "W" Står för "write mode" vilket betyder att vi vill skriva till vår fil.
+    json.dump är en metod från JSON biblioteket som sparar (data) vi fått med i filen vi vill spara den till.
+    ensure:ascii = false gör att tecken som t.e.x å,ä,ö sparas som tecken och inte Unicode-koder.
+    indent är mängden indenteringar, jag bara valde 4 för jag har för mig att det är standarden.
+    Notera att "file" är typ ett objekt, som vi deklarerade ovanför. "as file" Medans filename är endast adressen.
+    
+    Author: Jim
 """
 def writeData(data, filename):
     with open(filename, "w", encoding="utf-8") as file:
-        pass
+        json.dump(data, file, ensure_ascii=False, indent=4)
+
+""" 
+    Den här metoden är för att läsa datan vi har sparat istället. Den öppnar filen genom filnamnet.
+    "r" står för read, allt annat är precis som innan i första raden.
+    Därefter sparar vi allting i filen till variabeln "data" så vi har det lokalt.
+    Detta är lite fusk, eftersom vi vet inte exakt vad json.load gör.
+    Men det kan antagas att json går igenom all text i filen och sparar det i variabeln-
+    det lite coola med Python är att den automatiskt omvandlar JSON innehållet till Python datatypen och "data" anpassas automatiskt till den datatypen.
+    Därefter kan vi returnera data variabeln.
+"""
+def readData(filename):
+    with open(filename, "r", encoding="utf-8") as file:
+        data = json.load(file)
+        return data
+"""
+    Gjord för att testa att det jag gjort går och fungerar som jag vill!
+    "Dummy data" är vad jag i princip menar med denna kod.
+    Den kommer att användas när vi kör filen själv, återigen "if __name__ = "__main__" som förklarat i visitSweden.
+    Author: Jim
+"""
+if __name__ == "__main__":
+    testData = [
+        {
+            "name": "Malmö Festival",
+            "city": "Malmö",
+            "date": "2027-06-15",
+            "price": 500
+        },
+        {
+            "name": "Lundakarnevalen",
+            "city": "Lund",
+            "date": "2027-06-15",
+            "price": 500
+        }
+
+        ]
+    writeData(testData, "testTwo.json")
+    print(readData("testTwo.json"))
