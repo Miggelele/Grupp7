@@ -1,4 +1,5 @@
 import json
+from backend.visitSweden import searchEvent
 
 """ 
     Uhhh, här är rätt mycket att förklara egentligen, en del av det tänker jag säger sig själv.
@@ -32,24 +33,11 @@ def readData(filename):
 """
     Gjord för att testa att det jag gjort går och fungerar som jag vill!
     "Dummy data" är vad jag i princip menar med denna kod.
-    Den kommer att användas när vi kör filen själv, återigen "if __name__ = "__main__" som förklarat i visitSweden.
+    Den kommer att användas när vi kör filen själv, återigen "if __name__ = "__main__" som förklarat i visitSweden.'
+    Blivit utkommenterad för jag testat så att det fungerar. Har även skapat en ordentlig JSON fil vi får in från visitSweden.
     Author: Jim
 """
-if __name__ == "__main__":
-    testData = [
-        {
-            "name": "Malmö Festival",
-            "city": "Malmö",
-            "date": "2027-06-15",
-            "price": 500
-        },
-        {
-            "name": "Lundakarnevalen",
-            "city": "Lund",
-            "date": "2027-06-15",
-            "price": 500
-        }
-
-        ]
-    writeData(testData, "testTwo.json")
-    print(readData("testTwo.json"))
+##if __name__ == "__main__":
+    ##testData = searchEvent()
+    ##writeData(testData, "visitSwedenDummyData.json")
+   ## print(readData("visitSwedenDummyData.json"))
