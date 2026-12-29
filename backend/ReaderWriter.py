@@ -30,6 +30,18 @@ def readData(filename):
     with open(filename, "r", encoding="utf-8") as file:
         data = json.load(file)
         return data
+
+
+"""
+    Likadan som readData i början, skillnaden är att vi använder .split för att
+
+"""
+def readAPIKey(filename):
+    with open(filename, "r", encoding="utf-8") as file:
+        line = file.readline()
+        apiKey = line.split("=")[1].strip()
+        return apiKey
+
 """
     Gjord för att testa att det jag gjort går och fungerar som jag vill!
     "Dummy data" är vad jag i princip menar med denna kod.
@@ -40,4 +52,5 @@ def readData(filename):
 ##if __name__ == "__main__":
     ##testData = searchEvent()
     ##writeData(testData, "visitSwedenDummyData.json")
-   ## print(readData("visitSwedenDummyData.json"))
+    ##print(readAPIKey())
+

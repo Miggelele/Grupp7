@@ -1,7 +1,9 @@
 
 import requests
 
-"""API_KEY = här ska vår api nyckel stå"""
+from backend.ReaderWriter import readAPIKey
+
+API_KEY = readAPIKey("../.env")
 
 """Denna metoden tar reda på själva hållpltasens ID, den gör lite olika kollar t.ex om det användaren skriver 
 är en exakt match med vad hållplatsen faktiskt heter, sen så kollar det om det finns hållplatser som börjar på det användaren skrev.
