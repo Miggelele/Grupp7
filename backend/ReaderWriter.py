@@ -33,8 +33,12 @@ def readData(filename):
 
 
 """
-    Likadan som readData i början, skillnaden är att vi använder .split för att
-
+    Likadan som readData i början, men vi använder "line" för att bara läsa första linjen av filen.
+    Därefter skapar vi vår nyckel, .split är för att vi vill ignorera allt innan = tecknet.
+    [1] är för att vår nyckel kommer delas upp i allt innan = och allt efter (dvs [0] och [1].)
+    och med [1] så väljer vi allt efter =.
+    .strip() är för att ta bort tomrader (om du eventuellt lagt till ett mellanslag eller dylikt.)
+    Author: Jim
 """
 def readAPIKey(filename):
     with open(filename, "r", encoding="utf-8") as file:
@@ -50,7 +54,7 @@ def readAPIKey(filename):
     Author: Jim
 """
 ##if __name__ == "__main__":
-    ##testData = searchEvent()
-    ##writeData(testData, "visitSwedenDummyData.json")
-    ##print(readAPIKey())
+  ##  testData = searchEvent()
+   ## writeData(testData, "visitSwedenDummyData.json")
+    ##print(readData(""))
 
