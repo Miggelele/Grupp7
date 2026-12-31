@@ -5,7 +5,6 @@ Metoden kör först getStopId för startpunkten i resan, sedan likadant för slu
 båda värdena så söker vi efter den faktiskta resan. Just nu retuneras det hela trip objektet men det
 kan ändras på efterhand som vi ser vad frontend faktiskt vill ha tillbaks så att säga.
 Author: Erik"""
-API_KEY = ""
 def trip(startPoint, endPoint):
 
     startPoint = getStopId(startPoint)

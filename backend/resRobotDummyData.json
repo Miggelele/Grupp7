@@ -1,0 +1,2499 @@
+[
+    {
+        "Origin": {
+            "name": "Malmö Hyllie station",
+            "type": "ST",
+            "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+            "extId": "740001586",
+            "lon": 12.976927,
+            "lat": 55.563152,
+            "routeIdx": 6,
+            "prognosisType": "PROGNOSED",
+            "time": "17:30:00",
+            "date": "2026-12-31",
+            "minimumChangeDuration": "PT10M"
+        },
+        "Destination": {
+            "name": "Lund Bankgatan",
+            "type": "ST",
+            "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+            "extId": "740016757",
+            "lon": 13.195724,
+            "lat": 55.700579,
+            "routeIdx": 15,
+            "prognosisType": "PROGNOSED",
+            "time": "18:08:00",
+            "date": "2026-12-31",
+            "minimumChangeDuration": "PT3M"
+        },
+        "ServiceDays": [
+            {
+                "planningPeriodBegin": "2026-12-27",
+                "planningPeriodEnd": "2027-12-27",
+                "sDaysR": "inte varje dag",
+                "sDaysI": "2. jan t o m 12. jun 2027 lör; utom 27. mar, 24. apr, 1. maj; och 31. dec",
+                "sDaysB": "0A040810204081020408100040810000081020408100000000000000000000000000000000000000000000000000"
+            }
+        ],
+        "LegList": {
+            "Leg": [
+                {
+                    "Origin": {
+                        "name": "Malmö Hyllie station",
+                        "type": "ST",
+                        "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+                        "extId": "740001586",
+                        "lon": 12.976927,
+                        "lat": 55.563152,
+                        "routeIdx": 6,
+                        "prognosisType": "PROGNOSED",
+                        "time": "17:30:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Destination": {
+                        "name": "Lund Centralstation",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                        "extId": "740000120",
+                        "lon": 13.186897,
+                        "lat": 55.708103,
+                        "routeIdx": 13,
+                        "prognosisType": "PROGNOSED",
+                        "time": "17:56:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Notes": {
+                        "Note": [
+                            {
+                                "value": "Ej reservering",
+                                "key": "AE",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 13,
+                                "txtN": "Ej reservering"
+                            },
+                            {
+                                "value": "2 klass",
+                                "key": "BV",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 13,
+                                "txtN": "2 klass"
+                            },
+                            {
+                                "value": "Lag 2015:953 tillämpas",
+                                "key": "EG",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 13,
+                                "txtN": "Lag 2015:953 tillämpas"
+                            },
+                            {
+                                "value": "Rullstolsplats, ingen reservation, plant insteg",
+                                "key": "PC",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 13,
+                                "txtN": "Rullstolsplats, ingen reservation, plant insteg"
+                            },
+                            {
+                                "value": "Pågatågen",
+                                "key": "VG",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 13,
+                                "txtN": "Pågatågen"
+                            }
+                        ]
+                    },
+                    "JourneyDetailRef": {
+                        "ref": "1|108181|0|1|31122026"
+                    },
+                    "JourneyStatus": "P",
+                    "Product": [
+                        {
+                            "icon": {
+                                "res": "prod_gen"
+                            },
+                            "operatorInfo": {
+                                "name": "Skånetrafiken",
+                                "nameS": "276",
+                                "nameN": "276",
+                                "nameL": "Skånetrafiken",
+                                "id": "276"
+                            },
+                            "name": "Länstrafik tåg 1774",
+                            "internalName": "Länstrafik tåg 1774",
+                            "displayNumber": "1774",
+                            "num": "1774",
+                            "line": "1774",
+                            "lineId": "400000000000001240-1774",
+                            "catOut": "JLT",
+                            "catIn": "JLT",
+                            "catCode": "4",
+                            "cls": "16",
+                            "catOutS": "JLT",
+                            "catOutL": "Länstrafik tåg",
+                            "operatorCode": "276",
+                            "operator": "Skånetrafiken",
+                            "admin": "276430",
+                            "routeIdxFrom": 6,
+                            "routeIdxTo": 13,
+                            "matchId": "1774;1774;1774"
+                        }
+                    ],
+                    "Stops": {
+                        "Stop": [
+                            {
+                                "name": "Malmö Hyllie station",
+                                "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+                                "extId": "740001586",
+                                "routeIdx": 6,
+                                "lon": 12.976927,
+                                "lat": 55.563152,
+                                "depTime": "17:30:00",
+                                "depDate": "2026-12-31",
+                                "depDir": "Kävlinge station",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Malmö Triangeln station",
+                                "id": "A=1@O=Malmö Triangeln station@X=13001467@Y=55593203@U=1@L=740001587@",
+                                "extId": "740001587",
+                                "routeIdx": 7,
+                                "lon": 13.001467,
+                                "lat": 55.593203,
+                                "depTime": "17:33:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:33:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Malmö Centralstation",
+                                "id": "A=1@O=Malmö Centralstation@X=13000910@Y=55609456@U=1@L=740000003@",
+                                "extId": "740000003",
+                                "routeIdx": 8,
+                                "lon": 13.00091,
+                                "lat": 55.609456,
+                                "depTime": "17:39:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:37:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT15M"
+                            },
+                            {
+                                "name": "Burlöv station",
+                                "id": "A=1@O=Burlöv station@X=13079961@Y=55640810@U=1@L=740000937@",
+                                "extId": "740000937",
+                                "routeIdx": 9,
+                                "lon": 13.079961,
+                                "lat": 55.64081,
+                                "depTime": "17:44:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:44:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT5M"
+                            },
+                            {
+                                "name": "Åkarp station (Burlöv kn)",
+                                "id": "A=1@O=Åkarp station (Burlöv kn)@X=13108151@Y=55657431@U=1@L=740000960@",
+                                "extId": "740000960",
+                                "routeIdx": 10,
+                                "lon": 13.108151,
+                                "lat": 55.657431,
+                                "depTime": "17:47:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:47:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Hjärup station (Staffanstorp kn)",
+                                "id": "A=1@O=Hjärup station (Staffanstorp kn)@X=13136512@Y=55674151@U=1@L=740000942@",
+                                "extId": "740000942",
+                                "routeIdx": 11,
+                                "lon": 13.136512,
+                                "lat": 55.674151,
+                                "depTime": "17:50:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:50:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Klostergården station (Lund kn)",
+                                "id": "A=1@O=Klostergården station (Lund kn)@X=13172712@Y=55695276@U=1@L=740001375@",
+                                "extId": "740001375",
+                                "routeIdx": 12,
+                                "lon": 13.172712,
+                                "lat": 55.695276,
+                                "depTime": "17:53:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:53:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT26M"
+                            },
+                            {
+                                "name": "Lund Centralstation",
+                                "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                                "extId": "740000120",
+                                "routeIdx": 13,
+                                "lon": 13.186897,
+                                "lat": 55.708103,
+                                "arrTime": "17:56:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            }
+                        ]
+                    },
+                    "JourneyDetail": {
+                        "ref": "1|108181|0|1|31122026",
+                        "dayOfOperation": "2026-12-31"
+                    },
+                    "id": "0",
+                    "idx": 0,
+                    "name": "Länstrafik tåg 1774",
+                    "number": "1774",
+                    "category": "JLT",
+                    "type": "JNY",
+                    "reachable": true,
+                    "waitingState": "UNDEF",
+                    "direction": "Kävlinge station",
+                    "directionFlag": "2",
+                    "duration": "PT26M",
+                    "minimumChangeDuration": "PT6M"
+                },
+                {
+                    "Origin": {
+                        "name": "Lund Centralstation",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                        "extId": "740000120",
+                        "lon": 13.186897,
+                        "lat": 55.708103,
+                        "routeIdx": 12,
+                        "prognosisType": "PROGNOSED",
+                        "time": "18:05:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Destination": {
+                        "name": "Lund Bankgatan",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+                        "extId": "740016757",
+                        "lon": 13.195724,
+                        "lat": 55.700579,
+                        "routeIdx": 15,
+                        "prognosisType": "PROGNOSED",
+                        "time": "18:08:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT3M"
+                    },
+                    "Notes": {
+                        "Note": [
+                            {
+                                "value": "Lag 2015:953 tillämpas",
+                                "key": "EG",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 12,
+                                "routeIdxTo": 15,
+                                "txtN": "Lag 2015:953 tillämpas"
+                            }
+                        ]
+                    },
+                    "JourneyDetailRef": {
+                        "ref": "1|101390|1|1|31122026"
+                    },
+                    "JourneyStatus": "P",
+                    "Product": [
+                        {
+                            "icon": {
+                                "res": "prod_gen"
+                            },
+                            "operatorInfo": {
+                                "name": "Skånetrafiken",
+                                "nameS": "276",
+                                "nameN": "276",
+                                "nameL": "Skånetrafiken",
+                                "id": "276"
+                            },
+                            "name": "Länstrafik buss 3",
+                            "internalName": "Länstrafik buss 3",
+                            "displayNumber": "3",
+                            "num": "3",
+                            "line": "3",
+                            "lineId": "121120000334531669-3",
+                            "catOut": "BLT",
+                            "catIn": "BLT",
+                            "catCode": "7",
+                            "cls": "128",
+                            "catOutS": "BLT",
+                            "catOutL": "Länstrafik buss",
+                            "operatorCode": "276",
+                            "operator": "Skånetrafiken",
+                            "admin": "276276",
+                            "routeIdxFrom": 12,
+                            "routeIdxTo": 15,
+                            "matchId": "3;733;375"
+                        }
+                    ],
+                    "Stops": {
+                        "Stop": [
+                            {
+                                "name": "Lund Centralstation",
+                                "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                                "extId": "740000120",
+                                "routeIdx": 12,
+                                "lon": 13.186897,
+                                "lat": 55.708103,
+                                "depTime": "18:05:00",
+                                "depDate": "2026-12-31",
+                                "depDir": "Lund Drapavägen",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Lund Bantorget",
+                                "id": "A=1@O=Lund Bantorget@X=13187850@Y=55704418@U=1@L=740016547@",
+                                "extId": "740016547",
+                                "routeIdx": 13,
+                                "lon": 13.18785,
+                                "lat": 55.704418,
+                                "depTime": "18:05:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:05:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Lund Botulfsplatsen",
+                                "id": "A=1@O=Lund Botulfsplatsen@X=13193998@Y=55702152@U=1@L=740016981@",
+                                "extId": "740016981",
+                                "routeIdx": 14,
+                                "lon": 13.193998,
+                                "lat": 55.702152,
+                                "depTime": "18:08:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:08:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Lund Bankgatan",
+                                "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+                                "extId": "740016757",
+                                "routeIdx": 15,
+                                "lon": 13.195724,
+                                "lat": 55.700579,
+                                "arrTime": "18:08:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            }
+                        ]
+                    },
+                    "JourneyDetail": {
+                        "ref": "1|101390|1|1|31122026",
+                        "dayOfOperation": "2026-12-31"
+                    },
+                    "id": "1",
+                    "idx": 1,
+                    "name": "Länstrafik buss 3",
+                    "number": "3",
+                    "category": "BLT",
+                    "type": "JNY",
+                    "reachable": true,
+                    "waitingState": "UNDEF",
+                    "direction": "Lund Drapavägen",
+                    "directionFlag": "1",
+                    "duration": "PT3M"
+                }
+            ]
+        },
+        "calculation": "INITIAL",
+        "TripStatus": {
+            "economic": true,
+            "convenient": true,
+            "hintCode": 0
+        },
+        "idx": 0,
+        "tripId": "C-0",
+        "ctxRecon": "¶HKI¶T$A=1@O=Malmö Hyllie station@L=740001586@a=128@$A=1@O=Lund Centralstation@L=740000120@a=128@$202612311730$202612311756$JLT 1774$$1$$$$$$§T$A=1@O=Lund Centralstation@L=740000120@a=128@$A=1@O=Lund Bankgatan@L=740016757@a=128@$202612311805$202612311808$BLT    3$$1$$$$$$¶KC¶#VE#2#CF#100#CA#0#CM#0#SICT#0#AM#97#AM2#0#RT#4#¶KRCC¶#VE#1#",
+        "duration": "PT38M",
+        "rtDuration": "PT38M",
+        "checksum": "b8d0d18c_3",
+        "transferCount": 1
+    },
+    {
+        "Origin": {
+            "name": "Malmö Hyllie station",
+            "type": "ST",
+            "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+            "extId": "740001586",
+            "lon": 12.976927,
+            "lat": 55.563152,
+            "routeIdx": 6,
+            "prognosisType": "PROGNOSED",
+            "time": "17:30:00",
+            "date": "2026-12-31",
+            "minimumChangeDuration": "PT10M"
+        },
+        "Destination": {
+            "name": "Lund Bankgatan",
+            "type": "ST",
+            "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+            "extId": "740016757",
+            "lon": 13.195724,
+            "lat": 55.700579,
+            "time": "18:11:00",
+            "date": "2026-12-31",
+            "minimumChangeDuration": "PT3M"
+        },
+        "ServiceDays": [
+            {
+                "planningPeriodBegin": "2026-12-27",
+                "planningPeriodEnd": "2027-12-27",
+                "sDaysR": "inte varje dag",
+                "sDaysI": "2. jan t o m 5. dec 2027 lör, sön; utom 21. t o m 28. mar 2027, 24. apr, 24., 25. jul, 2. okt; och 31. dec, 1., 6. jan, 29. mar, 6. maj, 25. jun",
+                "sDaysB": "0F260C183060C183060C100860C181062C183060C1830E0C183000C183060C183060C083060C183060C183000000"
+            }
+        ],
+        "LegList": {
+            "Leg": [
+                {
+                    "Origin": {
+                        "name": "Malmö Hyllie station",
+                        "type": "ST",
+                        "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+                        "extId": "740001586",
+                        "lon": 12.976927,
+                        "lat": 55.563152,
+                        "routeIdx": 6,
+                        "prognosisType": "PROGNOSED",
+                        "time": "17:30:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Destination": {
+                        "name": "Lund Centralstation",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                        "extId": "740000120",
+                        "lon": 13.186897,
+                        "lat": 55.708103,
+                        "routeIdx": 13,
+                        "prognosisType": "PROGNOSED",
+                        "time": "17:56:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Notes": {
+                        "Note": [
+                            {
+                                "value": "Ej reservering",
+                                "key": "AE",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 13,
+                                "txtN": "Ej reservering"
+                            },
+                            {
+                                "value": "2 klass",
+                                "key": "BV",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 13,
+                                "txtN": "2 klass"
+                            },
+                            {
+                                "value": "Lag 2015:953 tillämpas",
+                                "key": "EG",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 13,
+                                "txtN": "Lag 2015:953 tillämpas"
+                            },
+                            {
+                                "value": "Rullstolsplats, ingen reservation, plant insteg",
+                                "key": "PC",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 13,
+                                "txtN": "Rullstolsplats, ingen reservation, plant insteg"
+                            },
+                            {
+                                "value": "Pågatågen",
+                                "key": "VG",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 13,
+                                "txtN": "Pågatågen"
+                            }
+                        ]
+                    },
+                    "JourneyDetailRef": {
+                        "ref": "1|108181|0|1|31122026"
+                    },
+                    "JourneyStatus": "P",
+                    "Product": [
+                        {
+                            "icon": {
+                                "res": "prod_gen"
+                            },
+                            "operatorInfo": {
+                                "name": "Skånetrafiken",
+                                "nameS": "276",
+                                "nameN": "276",
+                                "nameL": "Skånetrafiken",
+                                "id": "276"
+                            },
+                            "name": "Länstrafik tåg 1774",
+                            "internalName": "Länstrafik tåg 1774",
+                            "displayNumber": "1774",
+                            "num": "1774",
+                            "line": "1774",
+                            "lineId": "400000000000001240-1774",
+                            "catOut": "JLT",
+                            "catIn": "JLT",
+                            "catCode": "4",
+                            "cls": "16",
+                            "catOutS": "JLT",
+                            "catOutL": "Länstrafik tåg",
+                            "operatorCode": "276",
+                            "operator": "Skånetrafiken",
+                            "admin": "276430",
+                            "routeIdxFrom": 6,
+                            "routeIdxTo": 13,
+                            "matchId": "1774;1774;1774"
+                        }
+                    ],
+                    "Stops": {
+                        "Stop": [
+                            {
+                                "name": "Malmö Hyllie station",
+                                "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+                                "extId": "740001586",
+                                "routeIdx": 6,
+                                "lon": 12.976927,
+                                "lat": 55.563152,
+                                "depTime": "17:30:00",
+                                "depDate": "2026-12-31",
+                                "depDir": "Kävlinge station",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Malmö Triangeln station",
+                                "id": "A=1@O=Malmö Triangeln station@X=13001467@Y=55593203@U=1@L=740001587@",
+                                "extId": "740001587",
+                                "routeIdx": 7,
+                                "lon": 13.001467,
+                                "lat": 55.593203,
+                                "depTime": "17:33:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:33:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Malmö Centralstation",
+                                "id": "A=1@O=Malmö Centralstation@X=13000910@Y=55609456@U=1@L=740000003@",
+                                "extId": "740000003",
+                                "routeIdx": 8,
+                                "lon": 13.00091,
+                                "lat": 55.609456,
+                                "depTime": "17:39:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:37:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT15M"
+                            },
+                            {
+                                "name": "Burlöv station",
+                                "id": "A=1@O=Burlöv station@X=13079961@Y=55640810@U=1@L=740000937@",
+                                "extId": "740000937",
+                                "routeIdx": 9,
+                                "lon": 13.079961,
+                                "lat": 55.64081,
+                                "depTime": "17:44:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:44:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT5M"
+                            },
+                            {
+                                "name": "Åkarp station (Burlöv kn)",
+                                "id": "A=1@O=Åkarp station (Burlöv kn)@X=13108151@Y=55657431@U=1@L=740000960@",
+                                "extId": "740000960",
+                                "routeIdx": 10,
+                                "lon": 13.108151,
+                                "lat": 55.657431,
+                                "depTime": "17:47:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:47:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Hjärup station (Staffanstorp kn)",
+                                "id": "A=1@O=Hjärup station (Staffanstorp kn)@X=13136512@Y=55674151@U=1@L=740000942@",
+                                "extId": "740000942",
+                                "routeIdx": 11,
+                                "lon": 13.136512,
+                                "lat": 55.674151,
+                                "depTime": "17:50:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:50:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Klostergården station (Lund kn)",
+                                "id": "A=1@O=Klostergården station (Lund kn)@X=13172712@Y=55695276@U=1@L=740001375@",
+                                "extId": "740001375",
+                                "routeIdx": 12,
+                                "lon": 13.172712,
+                                "lat": 55.695276,
+                                "depTime": "17:53:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:53:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT26M"
+                            },
+                            {
+                                "name": "Lund Centralstation",
+                                "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                                "extId": "740000120",
+                                "routeIdx": 13,
+                                "lon": 13.186897,
+                                "lat": 55.708103,
+                                "arrTime": "17:56:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            }
+                        ]
+                    },
+                    "JourneyDetail": {
+                        "ref": "1|108181|0|1|31122026",
+                        "dayOfOperation": "2026-12-31"
+                    },
+                    "id": "0",
+                    "idx": 0,
+                    "name": "Länstrafik tåg 1774",
+                    "number": "1774",
+                    "category": "JLT",
+                    "type": "JNY",
+                    "reachable": true,
+                    "waitingState": "UNDEF",
+                    "direction": "Kävlinge station",
+                    "directionFlag": "2",
+                    "duration": "PT26M",
+                    "minimumChangeDuration": "PT15M"
+                },
+                {
+                    "Origin": {
+                        "name": "Lund Centralstation",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                        "extId": "740000120",
+                        "lon": 13.186897,
+                        "lat": 55.708103,
+                        "time": "17:56:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Destination": {
+                        "name": "Lund Bankgatan",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+                        "extId": "740016757",
+                        "lon": 13.195724,
+                        "lat": 55.700579,
+                        "time": "18:11:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT3M"
+                    },
+                    "GisRef": {
+                        "ref": "G|1|G@F|A=1@O=Lund Centralstation@L=740000120@a=128@|A=1@O=Lund Bankgatan@L=740016757@a=128@|31122026|175600|181100|fb|ft@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§bt@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§tt@0@5000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§||||"
+                    },
+                    "GisRoute": {
+                        "dist": 1247,
+                        "durS": "PT15M",
+                        "dirGeo": 0
+                    },
+                    "Product": [
+                        {
+                            "icon": {
+                                "res": "prod_walk"
+                            },
+                            "name": "Promenad",
+                            "internalName": "Promenad"
+                        }
+                    ],
+                    "id": "1",
+                    "idx": 1,
+                    "name": "Promenad",
+                    "type": "WALK",
+                    "duration": "PT15M",
+                    "dist": 1247
+                }
+            ]
+        },
+        "calculation": "INITIAL",
+        "TripStatus": {
+            "economic": true,
+            "convenient": true,
+            "hintCode": 0,
+            "unsharp": true
+        },
+        "idx": 1,
+        "tripId": "C-1",
+        "ctxRecon": "¶HKI¶T$A=1@O=Malmö Hyllie station@L=740001586@a=128@$A=1@O=Lund Centralstation@L=740000120@a=128@$202612311730$202612311756$JLT 1774$$1$$$$$$§G@F$A=1@O=Lund Centralstation@L=740000120@a=128@$A=1@O=Lund Bankgatan@L=740016757@a=128@$202612311756$202612311811$$$1$$$$$$¶GP¶ft@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§bt@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§tt@0@5000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§¶KC¶#VE#2#CF#100#CA#0#CM#0#SICT#0#AM#97#AM2#0#RT#4#¶KRCC¶#VE#1#",
+        "duration": "PT41M",
+        "rtDuration": "PT41M",
+        "checksum": "ffa5dac7_3"
+    },
+    {
+        "Origin": {
+            "name": "Malmö Hyllie station",
+            "type": "ST",
+            "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+            "extId": "740001586",
+            "lon": 12.976927,
+            "lat": 55.563152,
+            "routeIdx": 6,
+            "prognosisType": "PROGNOSED",
+            "time": "17:33:00",
+            "date": "2026-12-31",
+            "minimumChangeDuration": "PT10M"
+        },
+        "Destination": {
+            "name": "Lund Bankgatan",
+            "type": "ST",
+            "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+            "extId": "740016757",
+            "lon": 13.195724,
+            "lat": 55.700579,
+            "time": "18:07:00",
+            "date": "2026-12-31",
+            "minimumChangeDuration": "PT3M"
+        },
+        "ServiceDays": [
+            {
+                "planningPeriodBegin": "2026-12-27",
+                "planningPeriodEnd": "2027-12-27",
+                "sDaysR": "inte varje dag",
+                "sDaysI": "31. dec 2026 t o m 11. dec 2027; 16. t o m 31. jan 2027 mån - fre; 13. feb t o m 14. mar 2027 mån - fre; 3. t o m 25. apr 2027 mån - fre; utom 15. t o m 17. maj 2027",
+                "sDaysB": "FFFFF3E7CFFF3E7CF9F3FFFF9F3E7CFFFFE3FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFC0000"
+            }
+        ],
+        "LegList": {
+            "Leg": [
+                {
+                    "Origin": {
+                        "name": "Malmö Hyllie station",
+                        "type": "ST",
+                        "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+                        "extId": "740001586",
+                        "lon": 12.976927,
+                        "lat": 55.563152,
+                        "routeIdx": 6,
+                        "prognosisType": "PROGNOSED",
+                        "time": "17:33:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Destination": {
+                        "name": "Lund Centralstation",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                        "extId": "740000120",
+                        "lon": 13.186897,
+                        "lat": 55.708103,
+                        "routeIdx": 9,
+                        "prognosisType": "PROGNOSED",
+                        "time": "17:52:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Notes": {
+                        "Note": [
+                            {
+                                "value": "Ej reservering",
+                                "key": "AE",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 9,
+                                "txtN": "Ej reservering"
+                            },
+                            {
+                                "value": "Första och andra klass",
+                                "key": "DB",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 9,
+                                "txtN": "Första och andra klass"
+                            },
+                            {
+                                "value": "Lag 2015:953 tillämpas",
+                                "key": "EG",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 9,
+                                "txtN": "Lag 2015:953 tillämpas"
+                            },
+                            {
+                                "value": "Rullstolsplats, ingen reservation, plant insteg",
+                                "key": "PC",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 9,
+                                "txtN": "Rullstolsplats, ingen reservation, plant insteg"
+                            }
+                        ]
+                    },
+                    "JourneyDetailRef": {
+                        "ref": "1|145497|0|1|31122026"
+                    },
+                    "JourneyStatus": "P",
+                    "Product": [
+                        {
+                            "icon": {
+                                "res": "prod_gen"
+                            },
+                            "operatorInfo": {
+                                "name": "Öresundståg ",
+                                "nameS": "300",
+                                "nameN": "300",
+                                "nameL": "Öresundståg ",
+                                "id": "300"
+                            },
+                            "name": "Regional tåg 1102",
+                            "internalName": "Regional tåg 1102",
+                            "displayNumber": "1102",
+                            "num": "1102",
+                            "line": "1102",
+                            "lineId": "121120000382919570-1102",
+                            "catOut": "JRE",
+                            "catIn": "JRE",
+                            "catCode": "2",
+                            "cls": "4",
+                            "catOutS": "JRE",
+                            "catOutL": "Regional tåg",
+                            "operatorCode": "300",
+                            "operator": "Öresundståg ",
+                            "admin": "300300",
+                            "routeIdxFrom": 6,
+                            "routeIdxTo": 9,
+                            "matchId": "805;805;1102"
+                        }
+                    ],
+                    "Stops": {
+                        "Stop": [
+                            {
+                                "name": "Malmö Hyllie station",
+                                "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+                                "extId": "740001586",
+                                "routeIdx": 6,
+                                "lon": 12.976927,
+                                "lat": 55.563152,
+                                "depTime": "17:33:00",
+                                "depDate": "2026-12-31",
+                                "depDir": "Helsingborg Centralstation",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Malmö Triangeln station",
+                                "id": "A=1@O=Malmö Triangeln station@X=13001467@Y=55593203@U=1@L=740001587@",
+                                "extId": "740001587",
+                                "routeIdx": 7,
+                                "lon": 13.001467,
+                                "lat": 55.593203,
+                                "depTime": "17:36:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:36:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Malmö Centralstation",
+                                "id": "A=1@O=Malmö Centralstation@X=13000910@Y=55609456@U=1@L=740000003@",
+                                "extId": "740000003",
+                                "routeIdx": 8,
+                                "lon": 13.00091,
+                                "lat": 55.609456,
+                                "depTime": "17:42:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:40:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT15M"
+                            },
+                            {
+                                "name": "Lund Centralstation",
+                                "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                                "extId": "740000120",
+                                "routeIdx": 9,
+                                "lon": 13.186897,
+                                "lat": 55.708103,
+                                "arrTime": "17:52:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            }
+                        ]
+                    },
+                    "JourneyDetail": {
+                        "ref": "1|145497|0|1|31122026",
+                        "dayOfOperation": "2026-12-31"
+                    },
+                    "id": "0",
+                    "idx": 0,
+                    "name": "Regional tåg 1102",
+                    "number": "1102",
+                    "category": "JRE",
+                    "type": "JNY",
+                    "reachable": true,
+                    "waitingState": "UNDEF",
+                    "direction": "Helsingborg Centralstation",
+                    "directionFlag": "2",
+                    "duration": "PT19M",
+                    "minimumChangeDuration": "PT15M"
+                },
+                {
+                    "Origin": {
+                        "name": "Lund Centralstation",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                        "extId": "740000120",
+                        "lon": 13.186897,
+                        "lat": 55.708103,
+                        "time": "17:52:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Destination": {
+                        "name": "Lund Bankgatan",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+                        "extId": "740016757",
+                        "lon": 13.195724,
+                        "lat": 55.700579,
+                        "time": "18:07:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT3M"
+                    },
+                    "GisRef": {
+                        "ref": "G|1|G@F|A=1@O=Lund Centralstation@L=740000120@a=128@|A=1@O=Lund Bankgatan@L=740016757@a=128@|31122026|175200|180700|fb|ft@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§bt@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§tt@0@5000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§||||"
+                    },
+                    "GisRoute": {
+                        "dist": 1247,
+                        "durS": "PT15M",
+                        "dirGeo": 0
+                    },
+                    "Product": [
+                        {
+                            "icon": {
+                                "res": "prod_walk"
+                            },
+                            "name": "Promenad",
+                            "internalName": "Promenad"
+                        }
+                    ],
+                    "id": "1",
+                    "idx": 1,
+                    "name": "Promenad",
+                    "type": "WALK",
+                    "duration": "PT15M",
+                    "dist": 1247
+                }
+            ]
+        },
+        "calculation": "INITIAL",
+        "TripStatus": {
+            "hintCode": 0,
+            "unsharp": true
+        },
+        "idx": 2,
+        "tripId": "C-2",
+        "ctxRecon": "¶HKI¶T$A=1@O=Malmö Hyllie station@L=740001586@a=128@$A=1@O=Lund Centralstation@L=740000120@a=128@$202612311733$202612311752$JRE 1102$$1$$$$$$§G@F$A=1@O=Lund Centralstation@L=740000120@a=128@$A=1@O=Lund Bankgatan@L=740016757@a=128@$202612311752$202612311807$$$1$$$$$$¶GP¶ft@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§bt@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§tt@0@5000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§¶KC¶#VE#2#CF#100#CA#0#CM#0#SICT#0#AM#97#AM2#0#RT#4#¶KRCC¶#VE#1#",
+        "duration": "PT34M",
+        "rtDuration": "PT34M",
+        "checksum": "c2ff8ef3_3"
+    },
+    {
+        "Origin": {
+            "name": "Malmö Hyllie station",
+            "type": "ST",
+            "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+            "extId": "740001586",
+            "lon": 12.976927,
+            "lat": 55.563152,
+            "routeIdx": 0,
+            "prognosisType": "PROGNOSED",
+            "time": "17:42:00",
+            "date": "2026-12-31",
+            "minimumChangeDuration": "PT10M"
+        },
+        "Destination": {
+            "name": "Lund Bankgatan",
+            "type": "ST",
+            "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+            "extId": "740016757",
+            "lon": 13.195724,
+            "lat": 55.700579,
+            "time": "18:19:00",
+            "date": "2026-12-31",
+            "minimumChangeDuration": "PT3M"
+        },
+        "ServiceDays": [
+            {
+                "planningPeriodBegin": "2026-12-27",
+                "planningPeriodEnd": "2027-12-27",
+                "sDaysR": "inte varje dag",
+                "sDaysI": "31. dec 2026 t o m 9. dec 2027; utom 13. feb, 13. mar, 17., 24. apr, 5. jun, 11. sep, 2., 30. okt",
+                "sDaysB": "7FFFFFFFFFFF7FFFFFF7FFFFFFFEFDFFFFFFFFFF7FFFFFFFFFFFFFFFFFFFFFFFDFFFFEFFFFFFEFFFFFFFFFF00000"
+            }
+        ],
+        "LegList": {
+            "Leg": [
+                {
+                    "Origin": {
+                        "name": "Malmö Hyllie station",
+                        "type": "ST",
+                        "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+                        "extId": "740001586",
+                        "lon": 12.976927,
+                        "lat": 55.563152,
+                        "routeIdx": 0,
+                        "prognosisType": "PROGNOSED",
+                        "time": "17:42:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Destination": {
+                        "name": "Lund Centralstation",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                        "extId": "740000120",
+                        "lon": 13.186897,
+                        "lat": 55.708103,
+                        "routeIdx": 4,
+                        "prognosisType": "PROGNOSED",
+                        "time": "18:04:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Notes": {
+                        "Note": [
+                            {
+                                "value": "Ej reservering",
+                                "key": "AE",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 0,
+                                "routeIdxTo": 4,
+                                "txtN": "Ej reservering"
+                            },
+                            {
+                                "value": "2 klass",
+                                "key": "BV",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 0,
+                                "routeIdxTo": 4,
+                                "txtN": "2 klass"
+                            },
+                            {
+                                "value": "Lag 2015:953 tillämpas",
+                                "key": "EG",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 0,
+                                "routeIdxTo": 4,
+                                "txtN": "Lag 2015:953 tillämpas"
+                            },
+                            {
+                                "value": "Rullstolsplats, ingen reservation, plant insteg",
+                                "key": "PC",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 0,
+                                "routeIdxTo": 4,
+                                "txtN": "Rullstolsplats, ingen reservation, plant insteg"
+                            },
+                            {
+                                "value": "Pågatågen",
+                                "key": "VG",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 0,
+                                "routeIdxTo": 4,
+                                "txtN": "Pågatågen"
+                            }
+                        ]
+                    },
+                    "JourneyDetailRef": {
+                        "ref": "1|105954|0|1|31122026"
+                    },
+                    "JourneyStatus": "P",
+                    "Product": [
+                        {
+                            "icon": {
+                                "res": "prod_gen"
+                            },
+                            "operatorInfo": {
+                                "name": "Skånetrafiken",
+                                "nameS": "276",
+                                "nameN": "276",
+                                "nameL": "Skånetrafiken",
+                                "id": "276"
+                            },
+                            "name": "Länstrafik tåg 1576",
+                            "internalName": "Länstrafik tåg 1576",
+                            "displayNumber": "1576",
+                            "num": "1576",
+                            "line": "1576",
+                            "lineId": "400000000000001094-1576",
+                            "catOut": "JLT",
+                            "catIn": "JLT",
+                            "catCode": "4",
+                            "cls": "16",
+                            "catOutS": "JLT",
+                            "catOutL": "Länstrafik tåg",
+                            "operatorCode": "276",
+                            "operator": "Skånetrafiken",
+                            "admin": "276430",
+                            "routeIdxFrom": 0,
+                            "routeIdxTo": 4,
+                            "matchId": "1576;1576;1576"
+                        }
+                    ],
+                    "Stops": {
+                        "Stop": [
+                            {
+                                "name": "Malmö Hyllie station",
+                                "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+                                "extId": "740001586",
+                                "routeIdx": 0,
+                                "lon": 12.976927,
+                                "lat": 55.563152,
+                                "depPrognosisType": "PROGNOSED",
+                                "depTime": "17:42:00",
+                                "depDate": "2026-12-31",
+                                "depDir": "Åstorp station",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Malmö Triangeln station",
+                                "id": "A=1@O=Malmö Triangeln station@X=13001467@Y=55593203@U=1@L=740001587@",
+                                "extId": "740001587",
+                                "routeIdx": 1,
+                                "lon": 13.001467,
+                                "lat": 55.593203,
+                                "depTime": "17:45:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:45:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Malmö Centralstation",
+                                "id": "A=1@O=Malmö Centralstation@X=13000910@Y=55609456@U=1@L=740000003@",
+                                "extId": "740000003",
+                                "routeIdx": 2,
+                                "lon": 13.00091,
+                                "lat": 55.609456,
+                                "depTime": "17:51:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:49:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT15M"
+                            },
+                            {
+                                "name": "Burlöv station",
+                                "id": "A=1@O=Burlöv station@X=13079961@Y=55640810@U=1@L=740000937@",
+                                "extId": "740000937",
+                                "routeIdx": 3,
+                                "lon": 13.079961,
+                                "lat": 55.64081,
+                                "depTime": "17:56:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:56:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT5M"
+                            },
+                            {
+                                "name": "Lund Centralstation",
+                                "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                                "extId": "740000120",
+                                "routeIdx": 4,
+                                "lon": 13.186897,
+                                "lat": 55.708103,
+                                "arrTime": "18:04:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            }
+                        ]
+                    },
+                    "JourneyDetail": {
+                        "ref": "1|105954|0|1|31122026",
+                        "dayOfOperation": "2026-12-31"
+                    },
+                    "id": "0",
+                    "idx": 0,
+                    "name": "Länstrafik tåg 1576",
+                    "number": "1576",
+                    "category": "JLT",
+                    "type": "JNY",
+                    "reachable": true,
+                    "waitingState": "UNDEF",
+                    "direction": "Åstorp station",
+                    "directionFlag": "2",
+                    "duration": "PT22M",
+                    "minimumChangeDuration": "PT15M"
+                },
+                {
+                    "Origin": {
+                        "name": "Lund Centralstation",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                        "extId": "740000120",
+                        "lon": 13.186897,
+                        "lat": 55.708103,
+                        "time": "18:04:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Destination": {
+                        "name": "Lund Bankgatan",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+                        "extId": "740016757",
+                        "lon": 13.195724,
+                        "lat": 55.700579,
+                        "time": "18:19:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT3M"
+                    },
+                    "GisRef": {
+                        "ref": "G|1|G@F|A=1@O=Lund Centralstation@L=740000120@a=128@|A=1@O=Lund Bankgatan@L=740016757@a=128@|31122026|180400|181900|fb|ft@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§bt@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§tt@0@5000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§||||"
+                    },
+                    "GisRoute": {
+                        "dist": 1247,
+                        "durS": "PT15M",
+                        "dirGeo": 0
+                    },
+                    "Product": [
+                        {
+                            "icon": {
+                                "res": "prod_walk"
+                            },
+                            "name": "Promenad",
+                            "internalName": "Promenad"
+                        }
+                    ],
+                    "id": "1",
+                    "idx": 1,
+                    "name": "Promenad",
+                    "type": "WALK",
+                    "duration": "PT15M",
+                    "dist": 1247
+                }
+            ]
+        },
+        "calculation": "INITIAL",
+        "TripStatus": {
+            "hintCode": 0,
+            "unsharp": true
+        },
+        "idx": 3,
+        "tripId": "C-3",
+        "ctxRecon": "¶HKI¶T$A=1@O=Malmö Hyllie station@L=740001586@a=128@$A=1@O=Lund Centralstation@L=740000120@a=128@$202612311742$202612311804$JLT 1576$$1$$$$$$§G@F$A=1@O=Lund Centralstation@L=740000120@a=128@$A=1@O=Lund Bankgatan@L=740016757@a=128@$202612311804$202612311819$$$1$$$$$$¶GP¶ft@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§bt@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§tt@0@5000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§¶KC¶#VE#2#CF#100#CA#0#CM#0#SICT#0#AM#97#AM2#0#RT#4#¶KRCC¶#VE#1#",
+        "duration": "PT37M",
+        "rtDuration": "PT37M",
+        "checksum": "564f8990_3"
+    },
+    {
+        "Origin": {
+            "name": "Malmö Hyllie station",
+            "type": "ST",
+            "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+            "extId": "740001586",
+            "lon": 12.976927,
+            "lat": 55.563152,
+            "routeIdx": 4,
+            "prognosisType": "PROGNOSED",
+            "time": "17:45:00",
+            "date": "2026-12-31",
+            "minimumChangeDuration": "PT10M"
+        },
+        "Destination": {
+            "name": "Lund Bankgatan",
+            "type": "ST",
+            "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+            "extId": "740016757",
+            "lon": 13.195724,
+            "lat": 55.700579,
+            "routeIdx": 32,
+            "prognosisType": "PROGNOSED",
+            "time": "18:24:00",
+            "date": "2026-12-31",
+            "minimumChangeDuration": "PT3M"
+        },
+        "ServiceDays": [
+            {
+                "planningPeriodBegin": "2026-12-27",
+                "planningPeriodEnd": "2027-12-27",
+                "sDaysR": "inte varje dag",
+                "sDaysI": "2. jan t o m 12. jun 2027 lör; utom 27. mar, 24. apr, 1. maj; och 31. dec",
+                "sDaysB": "0A040810204081020408100040810000081020408100000000000000000000000000000000000000000000000000"
+            }
+        ],
+        "LegList": {
+            "Leg": [
+                {
+                    "Origin": {
+                        "name": "Malmö Hyllie station",
+                        "type": "ST",
+                        "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+                        "extId": "740001586",
+                        "lon": 12.976927,
+                        "lat": 55.563152,
+                        "routeIdx": 4,
+                        "prognosisType": "PROGNOSED",
+                        "time": "17:45:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Destination": {
+                        "name": "Burlöv station",
+                        "type": "ST",
+                        "id": "A=1@O=Burlöv station@X=13079961@Y=55640810@U=1@L=740000937@",
+                        "extId": "740000937",
+                        "lon": 13.079961,
+                        "lat": 55.64081,
+                        "routeIdx": 7,
+                        "prognosisType": "PROGNOSED",
+                        "time": "17:59:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT5M"
+                    },
+                    "Notes": {
+                        "Note": [
+                            {
+                                "value": "Ej reservering",
+                                "key": "AE",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 4,
+                                "routeIdxTo": 7,
+                                "txtN": "Ej reservering"
+                            },
+                            {
+                                "value": "2 klass",
+                                "key": "BV",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 4,
+                                "routeIdxTo": 7,
+                                "txtN": "2 klass"
+                            },
+                            {
+                                "value": "Lag 2015:953 tillämpas",
+                                "key": "EG",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 4,
+                                "routeIdxTo": 7,
+                                "txtN": "Lag 2015:953 tillämpas"
+                            },
+                            {
+                                "value": "Rullstolsplats, ingen reservation, plant insteg",
+                                "key": "PC",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 4,
+                                "routeIdxTo": 7,
+                                "txtN": "Rullstolsplats, ingen reservation, plant insteg"
+                            },
+                            {
+                                "value": "Pågatågen",
+                                "key": "VG",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 4,
+                                "routeIdxTo": 7,
+                                "txtN": "Pågatågen"
+                            }
+                        ]
+                    },
+                    "JourneyDetailRef": {
+                        "ref": "1|104230|0|1|31122026"
+                    },
+                    "JourneyStatus": "P",
+                    "Product": [
+                        {
+                            "icon": {
+                                "res": "prod_gen"
+                            },
+                            "operatorInfo": {
+                                "name": "Skånetrafiken",
+                                "nameS": "276",
+                                "nameN": "276",
+                                "nameL": "Skånetrafiken",
+                                "id": "276"
+                            },
+                            "name": "Länstrafik tåg 1278",
+                            "internalName": "Länstrafik tåg 1278",
+                            "displayNumber": "1278",
+                            "num": "1278",
+                            "line": "1278",
+                            "lineId": "400000000000000911-1278",
+                            "catOut": "JLT",
+                            "catIn": "JLT",
+                            "catCode": "4",
+                            "cls": "16",
+                            "catOutS": "JLT",
+                            "catOutL": "Länstrafik tåg",
+                            "operatorCode": "276",
+                            "operator": "Skånetrafiken",
+                            "admin": "276430",
+                            "routeIdxFrom": 4,
+                            "routeIdxTo": 7,
+                            "matchId": "1278;1278;1278"
+                        }
+                    ],
+                    "Stops": {
+                        "Stop": [
+                            {
+                                "name": "Malmö Hyllie station",
+                                "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+                                "extId": "740001586",
+                                "routeIdx": 4,
+                                "lon": 12.976927,
+                                "lat": 55.563152,
+                                "depTime": "17:45:00",
+                                "depDate": "2026-12-31",
+                                "depDir": "Lund Centralstation",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Malmö Triangeln station",
+                                "id": "A=1@O=Malmö Triangeln station@X=13001467@Y=55593203@U=1@L=740001587@",
+                                "extId": "740001587",
+                                "routeIdx": 5,
+                                "lon": 13.001467,
+                                "lat": 55.593203,
+                                "depTime": "17:48:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:48:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Malmö Centralstation",
+                                "id": "A=1@O=Malmö Centralstation@X=13000910@Y=55609456@U=1@L=740000003@",
+                                "extId": "740000003",
+                                "routeIdx": 6,
+                                "lon": 13.00091,
+                                "lat": 55.609456,
+                                "depTime": "17:54:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:52:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT15M"
+                            },
+                            {
+                                "name": "Burlöv station",
+                                "id": "A=1@O=Burlöv station@X=13079961@Y=55640810@U=1@L=740000937@",
+                                "extId": "740000937",
+                                "routeIdx": 7,
+                                "lon": 13.079961,
+                                "lat": 55.64081,
+                                "arrTime": "17:59:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT5M"
+                            }
+                        ]
+                    },
+                    "JourneyDetail": {
+                        "ref": "1|104230|0|1|31122026",
+                        "dayOfOperation": "2026-12-31"
+                    },
+                    "id": "0",
+                    "idx": 0,
+                    "name": "Länstrafik tåg 1278",
+                    "number": "1278",
+                    "category": "JLT",
+                    "type": "JNY",
+                    "reachable": true,
+                    "waitingState": "UNDEF",
+                    "direction": "Lund Centralstation",
+                    "directionFlag": "2",
+                    "duration": "PT14M",
+                    "minimumChangeDuration": "PT5M"
+                },
+                {
+                    "Origin": {
+                        "name": "Burlöv station",
+                        "type": "ST",
+                        "id": "A=1@O=Burlöv station@X=13079961@Y=55640810@U=1@L=740000937@",
+                        "extId": "740000937",
+                        "lon": 13.079961,
+                        "lat": 55.64081,
+                        "routeIdx": 16,
+                        "prognosisType": "PROGNOSED",
+                        "time": "18:05:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT5M"
+                    },
+                    "Destination": {
+                        "name": "Lund Bankgatan",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+                        "extId": "740016757",
+                        "lon": 13.195724,
+                        "lat": 55.700579,
+                        "routeIdx": 32,
+                        "prognosisType": "PROGNOSED",
+                        "time": "18:24:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT3M"
+                    },
+                    "Notes": {
+                        "Note": [
+                            {
+                                "value": "Lag 2015:953 tillämpas",
+                                "key": "EG",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 16,
+                                "routeIdxTo": 32,
+                                "txtN": "Lag 2015:953 tillämpas"
+                            }
+                        ]
+                    },
+                    "JourneyDetailRef": {
+                        "ref": "1|94530|1|1|31122026"
+                    },
+                    "JourneyStatus": "P",
+                    "Product": [
+                        {
+                            "icon": {
+                                "res": "prod_gen"
+                            },
+                            "operatorInfo": {
+                                "name": "Skånetrafiken",
+                                "nameS": "276",
+                                "nameN": "276",
+                                "nameL": "Skånetrafiken",
+                                "id": "276"
+                            },
+                            "name": "Länstrafik buss 130",
+                            "internalName": "Länstrafik buss 130",
+                            "displayNumber": "130",
+                            "num": "130",
+                            "line": "130",
+                            "lineId": "121120000401959188-130",
+                            "catOut": "BLT",
+                            "catIn": "BLT",
+                            "catCode": "7",
+                            "cls": "128",
+                            "catOutS": "BLT",
+                            "catOutL": "Länstrafik buss",
+                            "operatorCode": "276",
+                            "operator": "Skånetrafiken",
+                            "admin": "276276",
+                            "routeIdxFrom": 16,
+                            "routeIdxTo": 32,
+                            "matchId": "130;130;668"
+                        }
+                    ],
+                    "Stops": {
+                        "Stop": [
+                            {
+                                "name": "Burlöv station",
+                                "id": "A=1@O=Burlöv station@X=13079961@Y=55640810@U=1@L=740000937@",
+                                "extId": "740000937",
+                                "routeIdx": 16,
+                                "lon": 13.079961,
+                                "lat": 55.64081,
+                                "depTime": "18:05:00",
+                                "depDate": "2026-12-31",
+                                "depDir": "Lund Bankgatan",
+                                "minimumChangeDuration": "PT5M"
+                            },
+                            {
+                                "name": "Burlöv Kronetorp",
+                                "id": "A=1@O=Burlöv Kronetorp@X=13091872@Y=55641889@U=1@L=740074873@",
+                                "extId": "740074873",
+                                "routeIdx": 17,
+                                "lon": 13.091872,
+                                "lat": 55.641889,
+                                "depTime": "18:06:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:06:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Åkarp Sockervägen (Burlöv kn)",
+                                "id": "A=1@O=Åkarp Sockervägen (Burlöv kn)@X=13104241@Y=55647498@U=1@L=740016969@",
+                                "extId": "740016969",
+                                "routeIdx": 18,
+                                "lon": 13.104241,
+                                "lat": 55.647498,
+                                "depTime": "18:08:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:08:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Åkarp Alnarpsvägen (Burlöv kn)",
+                                "id": "A=1@O=Åkarp Alnarpsvägen (Burlöv kn)@X=13111019@Y=55649395@U=1@L=740011875@",
+                                "extId": "740011875",
+                                "routeIdx": 19,
+                                "lon": 13.111019,
+                                "lat": 55.649395,
+                                "depTime": "18:09:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:09:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Hvilan Lindvägen (Burlöv kn)",
+                                "id": "A=1@O=Hvilan Lindvägen (Burlöv kn)@X=13118417@Y=55650977@U=1@L=740074252@",
+                                "extId": "740074252",
+                                "routeIdx": 20,
+                                "lon": 13.118417,
+                                "lat": 55.650977,
+                                "depTime": "18:10:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:10:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Fattershus (Staffanstorp kn)",
+                                "id": "A=1@O=Fattershus (Staffanstorp kn)@X=13140171@Y=55659184@U=1@L=740012407@",
+                                "extId": "740012407",
+                                "routeIdx": 21,
+                                "lon": 13.140171,
+                                "lat": 55.659184,
+                                "depTime": "18:11:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:11:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Hjärup Åkerslund (Staffanstorp kn)",
+                                "id": "A=1@O=Hjärup Åkerslund (Staffanstorp kn)@X=13146265@Y=55663508@U=1@L=740012409@",
+                                "extId": "740012409",
+                                "routeIdx": 22,
+                                "lon": 13.146265,
+                                "lat": 55.663508,
+                                "depTime": "18:12:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:12:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Hjärup Skånebyn (Staffanstorp kn)",
+                                "id": "A=1@O=Hjärup Skånebyn (Staffanstorp kn)@X=13154482@Y=55666843@U=1@L=740016673@",
+                                "extId": "740016673",
+                                "routeIdx": 23,
+                                "lon": 13.154482,
+                                "lat": 55.666843,
+                                "depTime": "18:14:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:14:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Uppåkra Väståkravägen (Staffanstorp kn)",
+                                "id": "A=1@O=Uppåkra Väståkravägen (Staffanstorp kn)@X=13164936@Y=55671886@U=1@L=740012412@",
+                                "extId": "740012412",
+                                "routeIdx": 24,
+                                "lon": 13.164936,
+                                "lat": 55.671886,
+                                "depTime": "18:15:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:15:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Uppåkra Bergströmshusen (Staffanstorp kn)",
+                                "id": "A=1@O=Uppåkra Bergströmshusen (Staffanstorp kn)@X=13168990@Y=55676623@U=1@L=740024304@",
+                                "extId": "740024304",
+                                "routeIdx": 25,
+                                "lon": 13.16899,
+                                "lat": 55.676623,
+                                "depTime": "18:15:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:15:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Hunnerup (Lund kn)",
+                                "id": "A=1@O=Hunnerup (Lund kn)@X=13175633@Y=55680399@U=1@L=740016928@",
+                                "extId": "740016928",
+                                "routeIdx": 26,
+                                "lon": 13.175633,
+                                "lat": 55.680399,
+                                "depTime": "18:16:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:16:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT26M"
+                            },
+                            {
+                                "name": "Trafikplats Lund södra (Lund kn)",
+                                "id": "A=1@O=Trafikplats Lund södra (Lund kn)@X=13182843@Y=55680300@U=1@L=740016655@",
+                                "extId": "740016655",
+                                "routeIdx": 27,
+                                "lon": 13.182843,
+                                "lat": 55.6803,
+                                "depTime": "18:17:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:17:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Lund S:t Lars Trädgårdsgrinden",
+                                "id": "A=1@O=Lund S*3At Lars Trädgårdsgrinden@X=13186447@Y=55684965@U=1@L=740016900@",
+                                "extId": "740016900",
+                                "routeIdx": 28,
+                                "lon": 13.186447,
+                                "lat": 55.684965,
+                                "depTime": "18:19:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:19:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Lund Ruben Rausings gata",
+                                "id": "A=1@O=Lund Ruben Rausings gata@X=13187589@Y=55691563@U=1@L=740016898@",
+                                "extId": "740016898",
+                                "routeIdx": 29,
+                                "lon": 13.187589,
+                                "lat": 55.691563,
+                                "depTime": "18:20:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:20:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Lund Södertull",
+                                "id": "A=1@O=Lund Södertull@X=13189935@Y=55696552@U=1@L=740016897@",
+                                "extId": "740016897",
+                                "routeIdx": 30,
+                                "lon": 13.189935,
+                                "lat": 55.696552,
+                                "depTime": "18:21:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:21:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT26M"
+                            },
+                            {
+                                "name": "Lund Hospitalsgatan",
+                                "id": "A=1@O=Lund Hospitalsgatan@X=13194376@Y=55697388@U=1@L=740016896@",
+                                "extId": "740016896",
+                                "routeIdx": 31,
+                                "lon": 13.194376,
+                                "lat": 55.697388,
+                                "depTime": "18:22:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:22:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Lund Bankgatan",
+                                "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+                                "extId": "740016757",
+                                "routeIdx": 32,
+                                "lon": 13.195724,
+                                "lat": 55.700579,
+                                "arrPrognosisType": "PROGNOSED",
+                                "arrTime": "18:24:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            }
+                        ]
+                    },
+                    "JourneyDetail": {
+                        "ref": "1|94530|1|1|31122026",
+                        "dayOfOperation": "2026-12-31"
+                    },
+                    "id": "1",
+                    "idx": 1,
+                    "name": "Länstrafik buss 130",
+                    "number": "130",
+                    "category": "BLT",
+                    "type": "JNY",
+                    "reachable": true,
+                    "waitingState": "UNDEF",
+                    "direction": "Lund Bankgatan",
+                    "directionFlag": "2",
+                    "duration": "PT19M"
+                }
+            ]
+        },
+        "calculation": "INITIAL",
+        "TripStatus": {
+            "economic": true,
+            "convenient": true,
+            "hintCode": 0
+        },
+        "idx": 4,
+        "tripId": "C-4",
+        "ctxRecon": "¶HKI¶T$A=1@O=Malmö Hyllie station@L=740001586@a=128@$A=1@O=Burlöv station@L=740000937@a=128@$202612311745$202612311759$JLT 1278$$1$$$$$$§T$A=1@O=Burlöv station@L=740000937@a=128@$A=1@O=Lund Bankgatan@L=740016757@a=128@$202612311805$202612311824$BLT  130$$1$$$$$$¶KC¶#VE#2#CF#100#CA#0#CM#0#SICT#0#AM#97#AM2#0#RT#4#¶KRCC¶#VE#1#",
+        "duration": "PT39M",
+        "rtDuration": "PT39M",
+        "checksum": "b99c57e0_3",
+        "transferCount": 1
+    },
+    {
+        "Origin": {
+            "name": "Malmö Hyllie station",
+            "type": "ST",
+            "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+            "extId": "740001586",
+            "lon": 12.976927,
+            "lat": 55.563152,
+            "routeIdx": 4,
+            "prognosisType": "PROGNOSED",
+            "time": "17:45:00",
+            "date": "2026-12-31",
+            "minimumChangeDuration": "PT10M"
+        },
+        "Destination": {
+            "name": "Lund Bankgatan",
+            "type": "ST",
+            "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+            "extId": "740016757",
+            "lon": 13.195724,
+            "lat": 55.700579,
+            "time": "18:26:00",
+            "date": "2026-12-31",
+            "minimumChangeDuration": "PT3M"
+        },
+        "ServiceDays": [
+            {
+                "planningPeriodBegin": "2026-12-27",
+                "planningPeriodEnd": "2027-12-27",
+                "sDaysR": "inte varje dag",
+                "sDaysI": "31. dec 2026 t o m 9. dec 2027; utom 21. t o m 28. mar 2027, 24. apr, 17. t o m 25. jul 2027, 2. okt",
+                "sDaysB": "7FFFFFFFFFFFFFFFFFFFF00FFFFFFDFFFFFFFFFFFFFFFFFFFFC01FFFFFFFFFFFFFFFFEFFFFFFFFFFFFFFFFF00000"
+            }
+        ],
+        "LegList": {
+            "Leg": [
+                {
+                    "Origin": {
+                        "name": "Malmö Hyllie station",
+                        "type": "ST",
+                        "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+                        "extId": "740001586",
+                        "lon": 12.976927,
+                        "lat": 55.563152,
+                        "routeIdx": 4,
+                        "prognosisType": "PROGNOSED",
+                        "time": "17:45:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Destination": {
+                        "name": "Lund Centralstation",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                        "extId": "740000120",
+                        "lon": 13.186897,
+                        "lat": 55.708103,
+                        "routeIdx": 11,
+                        "prognosisType": "PROGNOSED",
+                        "time": "18:11:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Notes": {
+                        "Note": [
+                            {
+                                "value": "Ej reservering",
+                                "key": "AE",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 4,
+                                "routeIdxTo": 11,
+                                "txtN": "Ej reservering"
+                            },
+                            {
+                                "value": "2 klass",
+                                "key": "BV",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 4,
+                                "routeIdxTo": 11,
+                                "txtN": "2 klass"
+                            },
+                            {
+                                "value": "Lag 2015:953 tillämpas",
+                                "key": "EG",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 4,
+                                "routeIdxTo": 11,
+                                "txtN": "Lag 2015:953 tillämpas"
+                            },
+                            {
+                                "value": "Rullstolsplats, ingen reservation, plant insteg",
+                                "key": "PC",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 4,
+                                "routeIdxTo": 11,
+                                "txtN": "Rullstolsplats, ingen reservation, plant insteg"
+                            },
+                            {
+                                "value": "Pågatågen",
+                                "key": "VG",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 4,
+                                "routeIdxTo": 11,
+                                "txtN": "Pågatågen"
+                            }
+                        ]
+                    },
+                    "JourneyDetailRef": {
+                        "ref": "1|104230|0|1|31122026"
+                    },
+                    "JourneyStatus": "P",
+                    "Product": [
+                        {
+                            "icon": {
+                                "res": "prod_gen"
+                            },
+                            "operatorInfo": {
+                                "name": "Skånetrafiken",
+                                "nameS": "276",
+                                "nameN": "276",
+                                "nameL": "Skånetrafiken",
+                                "id": "276"
+                            },
+                            "name": "Länstrafik tåg 1278",
+                            "internalName": "Länstrafik tåg 1278",
+                            "displayNumber": "1278",
+                            "num": "1278",
+                            "line": "1278",
+                            "lineId": "400000000000000911-1278",
+                            "catOut": "JLT",
+                            "catIn": "JLT",
+                            "catCode": "4",
+                            "cls": "16",
+                            "catOutS": "JLT",
+                            "catOutL": "Länstrafik tåg",
+                            "operatorCode": "276",
+                            "operator": "Skånetrafiken",
+                            "admin": "276430",
+                            "routeIdxFrom": 4,
+                            "routeIdxTo": 11,
+                            "matchId": "1278;1278;1278"
+                        }
+                    ],
+                    "Stops": {
+                        "Stop": [
+                            {
+                                "name": "Malmö Hyllie station",
+                                "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+                                "extId": "740001586",
+                                "routeIdx": 4,
+                                "lon": 12.976927,
+                                "lat": 55.563152,
+                                "depTime": "17:45:00",
+                                "depDate": "2026-12-31",
+                                "depDir": "Lund Centralstation",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Malmö Triangeln station",
+                                "id": "A=1@O=Malmö Triangeln station@X=13001467@Y=55593203@U=1@L=740001587@",
+                                "extId": "740001587",
+                                "routeIdx": 5,
+                                "lon": 13.001467,
+                                "lat": 55.593203,
+                                "depTime": "17:48:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:48:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Malmö Centralstation",
+                                "id": "A=1@O=Malmö Centralstation@X=13000910@Y=55609456@U=1@L=740000003@",
+                                "extId": "740000003",
+                                "routeIdx": 6,
+                                "lon": 13.00091,
+                                "lat": 55.609456,
+                                "depTime": "17:54:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:52:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT15M"
+                            },
+                            {
+                                "name": "Burlöv station",
+                                "id": "A=1@O=Burlöv station@X=13079961@Y=55640810@U=1@L=740000937@",
+                                "extId": "740000937",
+                                "routeIdx": 7,
+                                "lon": 13.079961,
+                                "lat": 55.64081,
+                                "depTime": "17:59:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:59:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT5M"
+                            },
+                            {
+                                "name": "Åkarp station (Burlöv kn)",
+                                "id": "A=1@O=Åkarp station (Burlöv kn)@X=13108151@Y=55657431@U=1@L=740000960@",
+                                "extId": "740000960",
+                                "routeIdx": 8,
+                                "lon": 13.108151,
+                                "lat": 55.657431,
+                                "depTime": "18:02:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:02:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT3M"
+                            },
+                            {
+                                "name": "Hjärup station (Staffanstorp kn)",
+                                "id": "A=1@O=Hjärup station (Staffanstorp kn)@X=13136512@Y=55674151@U=1@L=740000942@",
+                                "extId": "740000942",
+                                "routeIdx": 9,
+                                "lon": 13.136512,
+                                "lat": 55.674151,
+                                "depTime": "18:05:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:05:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Klostergården station (Lund kn)",
+                                "id": "A=1@O=Klostergården station (Lund kn)@X=13172712@Y=55695276@U=1@L=740001375@",
+                                "extId": "740001375",
+                                "routeIdx": 10,
+                                "lon": 13.172712,
+                                "lat": 55.695276,
+                                "depTime": "18:08:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:08:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT26M"
+                            },
+                            {
+                                "name": "Lund Centralstation",
+                                "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                                "extId": "740000120",
+                                "routeIdx": 11,
+                                "lon": 13.186897,
+                                "lat": 55.708103,
+                                "arrPrognosisType": "PROGNOSED",
+                                "arrTime": "18:11:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            }
+                        ]
+                    },
+                    "JourneyDetail": {
+                        "ref": "1|104230|0|1|31122026",
+                        "dayOfOperation": "2026-12-31"
+                    },
+                    "id": "0",
+                    "idx": 0,
+                    "name": "Länstrafik tåg 1278",
+                    "number": "1278",
+                    "category": "JLT",
+                    "type": "JNY",
+                    "reachable": true,
+                    "waitingState": "UNDEF",
+                    "direction": "Lund Centralstation",
+                    "directionFlag": "2",
+                    "duration": "PT26M",
+                    "minimumChangeDuration": "PT15M"
+                },
+                {
+                    "Origin": {
+                        "name": "Lund Centralstation",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                        "extId": "740000120",
+                        "lon": 13.186897,
+                        "lat": 55.708103,
+                        "time": "18:11:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Destination": {
+                        "name": "Lund Bankgatan",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+                        "extId": "740016757",
+                        "lon": 13.195724,
+                        "lat": 55.700579,
+                        "time": "18:26:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT3M"
+                    },
+                    "GisRef": {
+                        "ref": "G|1|G@F|A=1@O=Lund Centralstation@L=740000120@a=128@|A=1@O=Lund Bankgatan@L=740016757@a=128@|31122026|181100|182600|fb|ft@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§bt@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§tt@0@5000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§||||"
+                    },
+                    "GisRoute": {
+                        "dist": 1247,
+                        "durS": "PT15M",
+                        "dirGeo": 0
+                    },
+                    "Product": [
+                        {
+                            "icon": {
+                                "res": "prod_walk"
+                            },
+                            "name": "Promenad",
+                            "internalName": "Promenad"
+                        }
+                    ],
+                    "id": "1",
+                    "idx": 1,
+                    "name": "Promenad",
+                    "type": "WALK",
+                    "duration": "PT15M",
+                    "dist": 1247
+                }
+            ]
+        },
+        "calculation": "INITIAL",
+        "TripStatus": {
+            "economic": true,
+            "convenient": true,
+            "hintCode": 0,
+            "unsharp": true
+        },
+        "idx": 5,
+        "tripId": "C-5",
+        "ctxRecon": "¶HKI¶T$A=1@O=Malmö Hyllie station@L=740001586@a=128@$A=1@O=Lund Centralstation@L=740000120@a=128@$202612311745$202612311811$JLT 1278$$1$$$$$$§G@F$A=1@O=Lund Centralstation@L=740000120@a=128@$A=1@O=Lund Bankgatan@L=740016757@a=128@$202612311811$202612311826$$$1$$$$$$¶GP¶ft@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§bt@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§tt@0@5000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§¶KC¶#VE#2#CF#100#CA#0#CM#0#SICT#0#AM#97#AM2#0#RT#4#¶KRCC¶#VE#1#",
+        "duration": "PT41M",
+        "rtDuration": "PT41M",
+        "checksum": "d4e37974_3"
+    },
+    {
+        "Origin": {
+            "name": "Malmö Hyllie station",
+            "type": "ST",
+            "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+            "extId": "740001586",
+            "lon": 12.976927,
+            "lat": 55.563152,
+            "routeIdx": 6,
+            "prognosisType": "PROGNOSED",
+            "time": "17:48:00",
+            "date": "2026-12-31",
+            "minimumChangeDuration": "PT10M"
+        },
+        "Destination": {
+            "name": "Lund Bankgatan",
+            "type": "ST",
+            "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+            "extId": "740016757",
+            "lon": 13.195724,
+            "lat": 55.700579,
+            "time": "18:24:00",
+            "date": "2026-12-31",
+            "minimumChangeDuration": "PT3M"
+        },
+        "ServiceDays": [
+            {
+                "planningPeriodBegin": "2026-12-27",
+                "planningPeriodEnd": "2027-12-27",
+                "sDaysR": "inte varje dag",
+                "sDaysI": "31. dec 2026 t o m 11. dec 2027; utom 13. feb, 13. mar",
+                "sDaysB": "FFFFFFFFFFFF7FFFFFF7FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFC0000"
+            }
+        ],
+        "LegList": {
+            "Leg": [
+                {
+                    "Origin": {
+                        "name": "Malmö Hyllie station",
+                        "type": "ST",
+                        "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+                        "extId": "740001586",
+                        "lon": 12.976927,
+                        "lat": 55.563152,
+                        "routeIdx": 6,
+                        "prognosisType": "PROGNOSED",
+                        "time": "17:48:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Destination": {
+                        "name": "Lund Centralstation",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                        "extId": "740000120",
+                        "lon": 13.186897,
+                        "lat": 55.708103,
+                        "routeIdx": 10,
+                        "prognosisType": "PROGNOSED",
+                        "time": "18:09:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Notes": {
+                        "Note": [
+                            {
+                                "value": "Ej reservering",
+                                "key": "AE",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 10,
+                                "txtN": "Ej reservering"
+                            },
+                            {
+                                "value": "Första och andra klass",
+                                "key": "DB",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 10,
+                                "txtN": "Första och andra klass"
+                            },
+                            {
+                                "value": "EU förordning 2021/782",
+                                "key": "EJ",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 10,
+                                "txtN": "EU förordning 2021/782"
+                            },
+                            {
+                                "value": "Rullstolsplats, ingen reservation, plant insteg",
+                                "key": "PC",
+                                "type": "A",
+                                "priority": 0,
+                                "routeIdxFrom": 6,
+                                "routeIdxTo": 10,
+                                "txtN": "Rullstolsplats, ingen reservation, plant insteg"
+                            }
+                        ]
+                    },
+                    "JourneyDetailRef": {
+                        "ref": "1|145119|0|1|31122026"
+                    },
+                    "JourneyStatus": "P",
+                    "Product": [
+                        {
+                            "icon": {
+                                "res": "prod_gen"
+                            },
+                            "operatorInfo": {
+                                "name": "Öresundståg ",
+                                "nameS": "300",
+                                "nameN": "300",
+                                "nameL": "Öresundståg ",
+                                "id": "300"
+                            },
+                            "name": "Regional tåg 1104",
+                            "internalName": "Regional tåg 1104",
+                            "displayNumber": "1104",
+                            "num": "1104",
+                            "line": "1104",
+                            "lineId": "121120000382919527-1104",
+                            "catOut": "JRE",
+                            "catIn": "JRE",
+                            "catCode": "2",
+                            "cls": "4",
+                            "catOutS": "JRE",
+                            "catOutL": "Regional tåg",
+                            "operatorCode": "300",
+                            "operator": "Öresundståg ",
+                            "admin": "300300",
+                            "routeIdxFrom": 6,
+                            "routeIdxTo": 10,
+                            "matchId": "803;803;1104"
+                        }
+                    ],
+                    "Stops": {
+                        "Stop": [
+                            {
+                                "name": "Malmö Hyllie station",
+                                "id": "A=1@O=Malmö Hyllie station@X=12976927@Y=55563152@U=1@L=740001586@",
+                                "extId": "740001586",
+                                "routeIdx": 6,
+                                "lon": 12.976927,
+                                "lat": 55.563152,
+                                "depTime": "17:48:00",
+                                "depDate": "2026-12-31",
+                                "depDir": "Kalmar Centralstation",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Malmö Triangeln station",
+                                "id": "A=1@O=Malmö Triangeln station@X=13001467@Y=55593203@U=1@L=740001587@",
+                                "extId": "740001587",
+                                "routeIdx": 7,
+                                "lon": 13.001467,
+                                "lat": 55.593203,
+                                "depTime": "17:51:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:51:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            },
+                            {
+                                "name": "Malmö Centralstation",
+                                "id": "A=1@O=Malmö Centralstation@X=13000910@Y=55609456@U=1@L=740000003@",
+                                "extId": "740000003",
+                                "routeIdx": 8,
+                                "lon": 13.00091,
+                                "lat": 55.609456,
+                                "depTime": "17:57:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "17:55:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT15M"
+                            },
+                            {
+                                "name": "Burlöv station",
+                                "id": "A=1@O=Burlöv station@X=13079961@Y=55640810@U=1@L=740000937@",
+                                "extId": "740000937",
+                                "routeIdx": 9,
+                                "lon": 13.079961,
+                                "lat": 55.64081,
+                                "depTime": "18:02:00",
+                                "depDate": "2026-12-31",
+                                "arrTime": "18:02:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT5M"
+                            },
+                            {
+                                "name": "Lund Centralstation",
+                                "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                                "extId": "740000120",
+                                "routeIdx": 10,
+                                "lon": 13.186897,
+                                "lat": 55.708103,
+                                "arrTime": "18:09:00",
+                                "arrDate": "2026-12-31",
+                                "minimumChangeDuration": "PT10M"
+                            }
+                        ]
+                    },
+                    "JourneyDetail": {
+                        "ref": "1|145119|0|1|31122026",
+                        "dayOfOperation": "2026-12-31"
+                    },
+                    "id": "0",
+                    "idx": 0,
+                    "name": "Regional tåg 1104",
+                    "number": "1104",
+                    "category": "JRE",
+                    "type": "JNY",
+                    "reachable": true,
+                    "waitingState": "UNDEF",
+                    "direction": "Kalmar Centralstation",
+                    "directionFlag": "2",
+                    "duration": "PT21M",
+                    "minimumChangeDuration": "PT15M"
+                },
+                {
+                    "Origin": {
+                        "name": "Lund Centralstation",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Centralstation@X=13186897@Y=55708103@U=1@L=740000120@",
+                        "extId": "740000120",
+                        "lon": 13.186897,
+                        "lat": 55.708103,
+                        "time": "18:09:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT10M"
+                    },
+                    "Destination": {
+                        "name": "Lund Bankgatan",
+                        "type": "ST",
+                        "id": "A=1@O=Lund Bankgatan@X=13195724@Y=55700579@U=1@L=740016757@",
+                        "extId": "740016757",
+                        "lon": 13.195724,
+                        "lat": 55.700579,
+                        "time": "18:24:00",
+                        "date": "2026-12-31",
+                        "minimumChangeDuration": "PT3M"
+                    },
+                    "GisRef": {
+                        "ref": "G|1|G@F|A=1@O=Lund Centralstation@L=740000120@a=128@|A=1@O=Lund Bankgatan@L=740016757@a=128@|31122026|180900|182400|fb|ft@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§bt@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§tt@0@5000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§||||"
+                    },
+                    "GisRoute": {
+                        "dist": 1247,
+                        "durS": "PT15M",
+                        "dirGeo": 0
+                    },
+                    "Product": [
+                        {
+                            "icon": {
+                                "res": "prod_walk"
+                            },
+                            "name": "Promenad",
+                            "internalName": "Promenad"
+                        }
+                    ],
+                    "id": "1",
+                    "idx": 1,
+                    "name": "Promenad",
+                    "type": "WALK",
+                    "duration": "PT15M",
+                    "dist": 1247
+                }
+            ]
+        },
+        "calculation": "INITIAL",
+        "TripStatus": {
+            "hintCode": 0,
+            "unsharp": true
+        },
+        "idx": 6,
+        "tripId": "C-6",
+        "ctxRecon": "¶HKI¶T$A=1@O=Malmö Hyllie station@L=740001586@a=128@$A=1@O=Lund Centralstation@L=740000120@a=128@$202612311748$202612311809$JRE 1104$$1$$$$$$§G@F$A=1@O=Lund Centralstation@L=740000120@a=128@$A=1@O=Lund Bankgatan@L=740016757@a=128@$202612311809$202612311824$$$1$$$$$$¶GP¶ft@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§bt@0@2000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§tt@0@5000@120@1@100@1@0@0@@@@@false@0@-1@0@-1@-1@$f@$f@$f@$f@$f@$§¶KC¶#VE#2#CF#100#CA#0#CM#0#SICT#0#AM#97#AM2#0#RT#4#¶KRCC¶#VE#1#",
+        "duration": "PT36M",
+        "rtDuration": "PT36M",
+        "checksum": "7793bb81_3"
+    }
+]
